@@ -15,6 +15,8 @@ stock season the dish, so no fourth ingredient is needed.
 
 import os
 
+# Revisi kecil: urutan sear-lalu-braise ini yang bikin kentang murah terasa mewah.
+
 ENTRY = (
     "Potatoes, salted butter, chicken stock: sear thick coins 6 min "
     "untouched in hot butter, add stock halfway, roast 25 min—"
